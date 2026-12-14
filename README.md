@@ -20,3 +20,19 @@ The app loads only the dashboard tables in `data/clean/`. The public release omi
 - Campaigns and revenue
 
 The Dockerfile is included for container hosting. Metric definitions and limitations appear in the dashboard's Metric definitions & data notes section.
+
+#Live Dashboard
+
+Explore the interactive NexaTel Customer Churn Analytics Dashboard:
+
+"View Live Dashboard" (https://nexatel-customer-churn-analytics-izbq76lanahuqzwgi5liae.streamlit.app/)
+
+Key Features
+
+- Executive overview of customer churn.
+- Customer segmentation analysis.
+- Churn trends and timeline.
+- Regional and city-tier filters.
+- Active subscribers and revenue exposure analysis.
+
+Technology Stack: Python, Streamlit, Pandas, Plotly, Data Analytics.
